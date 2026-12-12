@@ -1,0 +1,6 @@
+{
+  "name": "Digitace CRM",
+  "description": "Enterprise Lead Management & Sales Pipeline CRM for Digitace Tech Solutions Pvt. Ltd.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
